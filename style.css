@@ -713,3 +713,24 @@ footer span {
     }
 
 }
+/* PROJECT LINKS */
+
+.project-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.project-links a {
+    color: #008f83;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.project-links a:hover {
+    color: #00c9b7;
+    transform: translateY(-3px);
+}
